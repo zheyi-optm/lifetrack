@@ -1,1 +1,1 @@
-﻿{"apk":"https://zheyi-optm.github.io/lifetrack/lifetrack.apk","apkVersion":"8.7.1.3","version":"7.1.3","notes":["修复新建待办时进度节点保存不上的问题","修复重启后概览丢失「新建待办」的问题","未来七天热力图现在也计入进度节点"]}
+﻿{"apk":"https://zheyi-optm.github.io/lifetrack/lifetrack.apk","apkVersion":"8.7.1.4","version":"7.1.4","notes":"当天详情现在会列出当天的进度节点，点一下可进入对应待办"}
